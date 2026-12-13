@@ -2,17 +2,88 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Posts on Axel Carrillo&#39;s Website</title>
-    <link>https://axelcarrillo.xyz/posts/</link>
+    <link>http://localhost:1313/posts/</link>
     <description>Recent content in Posts on Axel Carrillo&#39;s Website</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 27 Feb 2025 20:43:50 -0600</lastBuildDate><atom:link href="https://axelcarrillo.xyz/posts/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Sat, 26 Apr 2025 21:06:31 -0600</lastBuildDate><atom:link href="http://localhost:1313/posts/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Solved exercises of Commutiative Algebra by Atiyah: Chapter 1</title>
+      <link>http://localhost:1313/posts/commutativealgebra/</link>
+      <pubDate>Fri, 25 Apr 2025 16:16:55 -0600</pubDate>
+      
+      <guid>http://localhost:1313/posts/commutativealgebra/</guid>
+      <description>&lt;h2 id=&#34;ideals-and-radicals&#34;&gt;Ideals and radicals&lt;/h2&gt;
+&lt;h3 id=&#34;let-be-x-a-nilpotent-element-of-a-ring-a-show-that-1x-is-a-unit-of-a-deduce-that-the-sum-of-a-nilpotent-element-and-a-unit-is-a-unit&#34;&gt;Let be $x$ a nilpotent element of a ring $A$. Show that $1+x$ is a unit of $A$. Deduce that the sum of a nilpotent element and a unit is a unit.&lt;/h3&gt;
+&lt;p&gt;Let be $k&amp;gt;1$ the smallest integer such that $x^k=0$, then we see that&lt;/p&gt;
+&lt;p&gt;\begin{equation}
+(1+x)(1-x+\ldots+(-1)^{k-1}x^{k-1})=1+(-1)^{k-1}x^k=1.
+\end{equation}&lt;/p&gt;
+&lt;p&gt;Analogous we see that for a unit $u\in A$ with $uv=1$ then&lt;/p&gt;
+&lt;p&gt;$$
+(u+x)=u(1+vx).
+$$&lt;/p&gt;
+&lt;p&gt;Noticing that $(vx)^k=$, then&lt;/p&gt;
+&lt;p&gt;$$
+(u+x)v(1+vx+\ldots+(-1)^{k-1}v^{k-1}x^{k-1})=(1+vx)(1+vx+\ldots+(-1)^{k-1}v^{k-1}x^{k-1})=1.
+$$&lt;/p&gt;
+&lt;h3 id=&#34;let-a-be-a-ring-and-let-ax-be-the-ring-of-polynomials-in-an-inderteminate-x-with-coefficients-in-a-let-fa_0a_1xldotsa_nxn-prove-that&#34;&gt;Let $A$ be a ring and let $A[x]$ be the ring of polynomials in an inderteminate $x$, with coefficients in $A$. Let $f=a_0+a_1x+\ldots+a_nx^n$. Prove that&lt;/h3&gt;
+&lt;h4 id=&#34;f-is-a-unit-iff-a_0-is-a-unit-in-a-and-a_1ldotsa_n-are-nilpotent&#34;&gt;f is a unit iff $a_0$ is a unit in $A$ and $a_1,\ldots,a_n$ are nilpotent.&lt;/h4&gt;
+&lt;p&gt;$(\Leftarrow)$ First suppose that  $a_0$ is a unit in $A$ and $a_1,\ldots,a_n$ are nilpotent, let&amp;rsquo;s prove by induction that $f$ is a unit.&lt;/p&gt;
+&lt;p&gt;Case $n=1$: Let $f=a_0+a_1x$, as $a_0$ is a unit and $a_1x$ is nilpotent then by  Ex. 1 $f$ is unit.&lt;/p&gt;
+&lt;p&gt;Inductive step: Assume that $f$ is a unit for $n=k$.&lt;/p&gt;
+&lt;p&gt;Case $n=k+1$ : Let $f=a_0+a_1x+\ldots +a_{k+1}x^{k+1}$, then we can define $f_k=a_0+a_1x+\ldots +a_kx^k$ which by the inductive step is a unit, then
+$$
+f=f_k+a_{k+1}x^{k+1}
+$$
+which again by Ex. 1 is a unit.&lt;/p&gt;
+&lt;p&gt;$(\Rightarrow)$ Now if $f$ is a unit and $g=b_0+b_1x+\ldots b_mx^m$ it&amp;rsquo;s inverse as $fg=1$ it follows that $a_0b_0=1$ and therefore $a_0$ is a unit.&lt;/p&gt;
+&lt;p&gt;$$
+\begin{aligned}
+a_nb_m&amp;amp;=0\
+a_nb_{m-1}+a_{n-1}b_m&amp;amp;=0\
+a_nb_{m-2}+a_{n-1} b_{m-1}+a_{n-2}b_{m}&amp;amp;=0\
+&amp;amp;\vdots
+\end{aligned}
+$$&lt;/p&gt;
+&lt;h4 id=&#34;f-is-nilpotent-leftrightarrow-a_0-a_1-ldots-a_n-are-nilpotent&#34;&gt;$f$ is nilpotent $\Leftrightarrow a_0, a_1, \ldots, a_n$ are nilpotent.&lt;/h4&gt;
+&lt;h4 id=&#34;f-is-a-zero-divisor-leftrightarrow-there-exists-a-neq-0-in-a-such-that-a-f0-choose-a-polynomial-gb_0b_1-xcdotsb_m-xm-of-least-degree-m-such-that-f-g0-then-a_n-b_m0-hence-a_n-g0-because-a_n-g-annihilates-f-and-has-degree-m-now-show-by-induction-that-a_n-r-g00-leqslant-r-leqslant-n&#34;&gt;$f$ is a zero-divisor $\Leftrightarrow$ there exists $a \neq 0$ in $A$ such that $a f=0$. [Choose a polynomial $g=b_0+b_1 x+\cdots+b_m x^m$ of least degree $m$ such that $f g=0$. Then $a_n b_m=0$, hence $a_n g=0$ (because $a_n g$ annihilates $f$ and has degree $&amp;lt;m)$. Now show by induction that $a_{n-r} g=0(0 \leqslant r \leqslant n)$.]&lt;/h4&gt;
+&lt;h4 id=&#34;f-is-said-to-be-primitive-if-lefta_0-a_1-ldots-a_nright1-prove-that-if-f-g-in-ax-then-f-g-is-primitive-leftrightarrow-f-and-g-are-primitive&#34;&gt;$f$ is said to be primitive if $\left(a_0, a_1, \ldots, a_n\right)=(1)$. Prove that if $f, g \in A[x]$, then $f g$ is primitive $\Leftrightarrow f$ and $g$ are primitive.&lt;/h4&gt;
+&lt;h3 id=&#34;generalize-the-results-of-exercise-2-to-a-polynomial-ring-aleftx_1-ldots-x_rright-in-several-indeterminates&#34;&gt;Generalize the results of Exercise 2 to a polynomial ring $A\left[x_1, \ldots, x_r\right]$ in several indeterminates.&lt;/h3&gt;
+&lt;h3 id=&#34;in-the-ring-ax-the-jacobson-radical-is-equal-to-the-nilradical&#34;&gt;In the ring $A[x]$, the Jacobson radical is equal to the nilradical.&lt;/h3&gt;
+&lt;p&gt;If $\mathfrak{J}$ denote the Jacobson radical and $\mathfrak{R}$ denote the nilradical, let be  $x\in\mathfrak{R}$ then $-xy\in\mathfrak{R}$ forall $y\in A[x]$ by Ex.1 $1-xy$ is a a unit and by proposition 1.9 $x\in\mathfrak{J}$, then $\mathfrak{R}\subseteq\mathfrak{J}$&lt;/p&gt;
+&lt;p&gt;by prop 1.9 $a+xf$ is a unit and by Ex. 2.2 all the coeficients are nilpotent any by Ex 2.3 it follows that $f$ is nilpotent, then $\mathfrak{J}\subseteq\mathfrak{R}$&lt;/p&gt;
+&lt;h3 id=&#34;let-a-be-a-ring-and-let-ax-be-the-ring-of-formal-power-series-fsum_n0infty-a_n-xn-with-coefficients-in-a-show-that&#34;&gt;Let $A$ be a ring and let $A[[x]]$ be the ring of formal power series $f=\sum_{n=0}^{\infty} a_n x^n$ with coefficients in $A$. Show that&lt;/h3&gt;
+&lt;h4 id=&#34;f-is-a-unit-in-ax-leftrightarrow-a_0-is-a-unit-in-a&#34;&gt;$f$ is a unit in $A[[x]] \Leftrightarrow a_0$ is a unit in $A$.&lt;/h4&gt;
+&lt;p&gt;$(\Righarrow)$ If $f$ is a unit, let be $g\in$&lt;/p&gt;
+&lt;h4 id=&#34;if-f-is-nilpotent-then-a_n-is-nilpotent-for-all-n-geqslant-0-is-the-converse-true-see-chapter-7-exercise-2&#34;&gt;If $f$ is nilpotent, then $a_n$ is nilpotent for all $n \geqslant 0$. Is the converse true? (See Chapter 7, Exercise 2.)&lt;/h4&gt;
+&lt;h4 id=&#34;f-belongs-to-the-jacobson-radical-of-ax-propto-a_0-belongs-to-the-jacobson-radical-of-a&#34;&gt;$f$ belongs to the Jacobson radical of $A[[x]] \propto a_0$ belongs to the Jacobson radical of $A$.&lt;/h4&gt;
+&lt;h4 id=&#34;the-contraction-of-a-maximal-ideal-m-of-ax-is-a-maximal-ideal-of-a-and-mathfrakm-is-generated-by-mc-and-x&#34;&gt;The contraction of a maximal ideal $m$ of $A[[x]]$ is a maximal ideal of $A$, and $\mathfrak{m}$ is generated by $m^c$ and $x$.&lt;/h4&gt;
+&lt;h4 id=&#34;every-prime-ideal-of-a-is-the-contraction-of-a-prime-ideal-of-ax&#34;&gt;Every prime ideal of $A$ is the contraction of a prime ideal of $A[[x]]$.&lt;/h4&gt;
+&lt;h3 id=&#34;a-ring-a-is-such-that-every-ideal-not-contained-in-the-nilradical-contains-a-nonzero-idempotent-that-is-an-element-e-such-that-e2e-neq-0--prove-that-the-nilradical-and-jacobson-radical-of-a-are-equal&#34;&gt;A ring $A$ is such that every ideal not contained in the nilradical contains a nonzero idempotent (that is, an element $e$ such that $e^2=e \neq 0$ ). Prove that the nilradical and Jacobson radical of $A$ are equal.&lt;/h3&gt;
+&lt;h3 id=&#34;let-a-be-a-ring-in-which-every-element-x-satisfies-xnx-for-some-n1-depending-on-boldsymbolx--show-that-every-prime-ideal-in-a-is-maximal&#34;&gt;Let $A$ be a ring in which every element $x$ satisfies $x^n=x$ for some $n&amp;gt;1$ (depending on $\boldsymbol{x}$ ). Show that every prime ideal in $A$ is maximal.&lt;/h3&gt;
+&lt;h3 id=&#34;let-a-be-a-ring-neq-0-show-that-the-set-of-prime-ideals-of-a-has-minimal-elements-with-respect-to-inclusion&#34;&gt;Let $A$ be a ring $\neq 0$. Show that the set of prime ideals of $A$ has minimal elements with respect to inclusion.&lt;/h3&gt;
+&lt;h3 id=&#34;let-a-be-an-ideal-neq1-in-a-ring-a-show-that-ara-leftrightarrow-a-is-an-intersection-of-prime-ideals&#34;&gt;Let $a$ be an ideal $\neq(1)$ in a ring $A$. Show that $a=r(a) \Leftrightarrow a$ is an intersection of prime ideals.&lt;/h3&gt;
+&lt;h2 id=&#34;the-prime-spectrum-of-a-ring&#34;&gt;The prime spectrum of a ring&lt;/h2&gt;
+&lt;h3 id=&#34;let-a-be-a-ring-and-let-x-be-the-set-of-all-prime-ideals-of-a-for-each-subset-e-of-a-let-ve-denote-the-set-of-all-prime-ideals-of-a-which-contain-e-prove-that&#34;&gt;Let $A$ be a ring and let $X$ be the set of all prime ideals of $A$. For each subset $E$ of $A$, let $V(E)$ denote the set of all prime ideals of $A$ which contain $E$. Prove that&lt;/h3&gt;
+&lt;h4 id=&#34;if-a-is-the-ideal-generated-by-e-then-vevavra&#34;&gt;if $a$ is the ideal generated by $E$, then $V(E)=V(a)=V(r(a))$.&lt;/h4&gt;
+&lt;h4 id=&#34;v0x-v1varnothing&#34;&gt;$V(0)=X, V(1)=\varnothing$.&lt;/h4&gt;
+&lt;h4 id=&#34;if-lefte_iright_t-e-l-is-any-family-of-subsets-of-a-then&#34;&gt;if $\left(E_i\right)_{t e l}$ is any family of subsets of $A$, then&lt;/h4&gt;
+&lt;p&gt;$$
+V\left(\bigcup_{t \in I} E_t\right)=\bigcap_{\text {et }} V\left(E_i\right) .
+$$&lt;/p&gt;
+&lt;h4 id=&#34;vmathfraka-cap-mathfrakbvmathfraka-bvmathfraka-cup-vmathfrakb-for-any-ideals-mathfraka-mathfrakb-of-a&#34;&gt;$V(\mathfrak{a} \cap \mathfrak{b})=V(\mathfrak{a b})=V(\mathfrak{a}) \cup V(\mathfrak{b})$ for any ideals $\mathfrak{a}, \mathfrak{b}$ of $A$.&lt;/h4&gt;
+&lt;p&gt;These results show that the sets $V(E)$ satisfy the axioms for closed sets in a topological space. The resulting topology is called the Zariski topology. The topological space $X$ is called the prime spectrum of $A$, and is written $\operatorname{Spec}(A)$.&lt;/p&gt;
+&lt;h3 id=&#34;draw-pictures-of-operatornamespecz-operatornamespecmathbbr-operatornamespeccx-operatornamespecmathbfrx-operatornamespeczx&#34;&gt;Draw pictures of $\operatorname{Spec}(Z), \operatorname{Spec}(\mathbb{R}), \operatorname{Spec}(C[x]), \operatorname{Spec}(\mathbf{R}[x]), \operatorname{Spec}(Z[x])$.&lt;/h3&gt;
+</description>
+    </item>
+    
     <item>
       <title>Homework 1</title>
-      <link>https://axelcarrillo.xyz/posts/riegeo_hw01/</link>
+      <link>http://localhost:1313/posts/riegeo_hw01/</link>
       <pubDate>Tue, 04 Feb 2025 21:39:29 -0600</pubDate>
       
-      <guid>https://axelcarrillo.xyz/posts/riegeo_hw01/</guid>
+      <guid>http://localhost:1313/posts/riegeo_hw01/</guid>
       <description>&lt;p&gt;For shortest we will refer a smooth manifold simply as a manifold.&lt;/p&gt;
 &lt;h2 id=&#34;prove-that&#34;&gt;Prove that:&lt;/h2&gt;
 &lt;h3 id=&#34;a-the-sphere-is-a-manifold-of-dimension-2&#34;&gt;(a) The sphere is a manifold of dimension 2.&lt;/h3&gt;
@@ -26,7 +97,7 @@
 &lt;h2 id=&#34;prove-that-if-m-is-a-path-connected-manifold-then-given-p_1p_2in-m-there-exists-a-differentiable-map-from-p_1-to-p_2&#34;&gt;Prove that if $M$ is a path-connected manifold then given $p_1,p_2\in M$ there exists a differentiable map from $p_1$ to $p_2$.&lt;/h2&gt;
 &lt;p&gt;Remembering the definition of differentiable map:&lt;/p&gt;
 &lt;h2 id=&#34;let-snmin-m_nmathbbr-mtm-prove-that-sn-is-a-manifold-of-dimension-nn12-show-that-the-function-is-differentiable-and-compute-df_m-for-any-min-m_nmathbbr-in-particular-compute-df_operatornameid_n&#34;&gt;Let $S(n):={M\in M_n(\mathbb{R})| M^t=M}$. Prove that $S(n)$ is a manifold of dimension $n(n+1)/2$. Show that the function is differentiable and compute $df_M$ for any $M\in M_n(\mathbb{R})$. In particular compute $df_{\operatorname{Id}_n}$.&lt;/h2&gt;
-&lt;h2 id=&#34;let-phi-x-and-psi-y-two-local-charts-of-pin-m-then-we-know-that--lbrace-fracpartialpartial-xi_prbrace-and-lbrace-fracpartialpartial-yi_prbracei--are-basis-of-t_pm-compute-the-coeficients-of-the-basis-change-matrix&#34;&gt;Let $(\phi, X)$ and $(\psi, Y)$ two local charts of $p\in M$. Then we know that &lt;!-- raw HTML omitted --&gt; $\lbrace \frac{\partial}{\partial x^i}|_p\rbrace$ and $\lbrace \frac{\partial}{\partial y^i}|_p\rbrace$i &lt;!-- raw HTML omitted --&gt; are basis of $T_pM$. Compute the coeficients of the basis change matrix.&lt;/h2&gt;
+&lt;h2 id=&#34;let-phi-x-and-psi-y-two-local-charts-of-pin-m-then-we-know-that-br-lbrace-fracpartialpartial-xi_prbrace-and-lbrace-fracpartialpartial-yi_prbracei-br-are-basis-of-t_pm-compute-the-coeficients-of-the-basis-change-matrix&#34;&gt;Let $(\phi, X)$ and $(\psi, Y)$ two local charts of $p\in M$. Then we know that &lt;!-- raw HTML omitted --&gt; $\lbrace \frac{\partial}{\partial x^i}|_p\rbrace$ and $\lbrace \frac{\partial}{\partial y^i}|_p\rbrace$i &lt;!-- raw HTML omitted --&gt; are basis of $T_pM$. Compute the coeficients of the basis change matrix.&lt;/h2&gt;
 &lt;h2 id=&#34;show-that-a-subset-x-of-a-manifold-m-is-a-submanifold-of-the-same-dimension-if-and-only-if-is-open&#34;&gt;Show that a subset $X$ of a manifold $M$ is a submanifold of the same dimension if and only if is open.&lt;/h2&gt;
 &lt;h2 id=&#34;show-that-given-a-manifold-m-of-dimension-n-el-haz-tangente-tm-es-una-manifold-of-dimension-2n&#34;&gt;Show that given a manifold $M$ of dimension $n$, el haz tangente $TM$ es una manifold of dimension $2n$.&lt;/h2&gt;
 &lt;h2 id=&#34;given-two-smooth-manifolds-mn-compute-t_pqmtimes-n-in-addition-compute-the-tangent-space-of-a-point-of-a-mathbbr-vector-space-of-finite-dimension&#34;&gt;Given two smooth manifolds $M,N$ compute $T_{(p,q)}(M\times N)$. In addition compute the tangent space of a point of a $\mathbb{R}$-vector space of finite dimension.&lt;/h2&gt;
