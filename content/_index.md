@@ -1,3 +1,6 @@
++++
+
++++
 {{< figure src="/Selfie3.JPG" alt="Foto de Axel Carrillo" width="220" class="foto-perfil" >}}
 Hi! This is my personal webpage. This website intent to be a intermediate between a personal and academic webpage.
 
