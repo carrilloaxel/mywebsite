@@ -46,7 +46,8 @@ numberedSubtitles = true
         async>
 </script>
   """
-
+  [params.buymeacoffee]
+  code = ""
 
   [params.sharingbuttons]
   facebook = true
