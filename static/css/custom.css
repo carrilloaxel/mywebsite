@@ -1,0 +1,10 @@
+.foto-perfil {
+  text-align: center;
+  margin: 1rem auto;
+}
+.foto-perfil img {
+  width: 220px;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 50%;
+}
