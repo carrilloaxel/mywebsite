@@ -1,3 +1,4 @@
+{{< figure src="/foto.jpg" alt="Foto de Axel Carrillo" width="220" class="Selfie3" >}}
 Hi! This is my personal webpage. This website intent to be a intermediate between a personal and academic webpage.
 
 I'm currently a master's student in pure mathematics at the Center for Research in Mathematics (CIMAT) in Guanajuato, Mexico. I received my B. Sc. in mathematics and physics from the Instituto Politécnico Naxional (National Polytechnic Institute) in Mexico City.
