@@ -16,11 +16,12 @@ I'm currently a master's student in pure mathematics at the Center for Research 
 
 **Hobbies**: Politics, specialty coffee and watercoloring.
 
-**My stand on AI**: I don't have a definitive opinion about AI, specially because of the  we live on a very complicated world nowadays to do . Nevertheless I can 
+**My stand on AI**: I don't have a definitive opinion about AI (LLM), specially because of the everchanging world we live on. Nevertheless I'm very concern about a the technofeudalism system we are heading and I'm convinced that real life actions are required. 
 
-- Make all this site avalaible both on english or spanish
+To be complete transparent there are thing for wich I will use AI for this website:
+- Make all this site avalaible both on english, spanish 
 - Digitalize handwritten notes.
-- Make simple changes on the format of the website.
+- Use the framework of the [Gerby project](https://gerby-project.github.io/) to implent Tikz diagrams .
 
 In my everyday life I used AI mainly as another search engine and also to fix problems that surge on my linux system.
   
